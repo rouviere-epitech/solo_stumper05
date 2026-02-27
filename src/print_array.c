@@ -8,12 +8,8 @@
 
 int print_array(char **array)
 {
-    int array_len = 0;
-
     if (!array)
         return 84;
-    for (; array[array_len]; array_len++) {
-    }
     for (int i = 1; array[i]; i++) {
         if (my_putstr(array[i]) != 0)
             return 84;
